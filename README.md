@@ -1,5 +1,10 @@
 # Icone Desktop — GNOME Shell extension
 
+[![Check](https://github.com/euschi/gnome_desktop_extension/actions/workflows/check.yml/badge.svg?branch=develop)](https://github.com/euschi/gnome_desktop_extension/actions/workflows/check.yml?query=branch%3Adevelop)
+[![version](https://img.shields.io/github/v/tag/euschi/gnome_desktop_extension?sort=date&label=version&color=blue)](https://github.com/euschi/gnome_desktop_extension/tags)
+![GNOME Shell 51](https://img.shields.io/badge/GNOME%20Shell-51-blue)
+[![license](https://img.shields.io/github/license/euschi/gnome_desktop_extension?label=license&color=blue)](LICENSE)
+
 Brings **desktop icons** back to GNOME. It shows the contents of the Desktop
 folder (plus Trash, Home and mounted drives) right on the wallpaper, with
 everything you would expect from a "classic" desktop: multiple selection,
